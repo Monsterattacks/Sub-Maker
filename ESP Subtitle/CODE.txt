@@ -1,0 +1,1 @@
+py .\subtitle_spanish.py ".\MyVideo.mp4" --lang es
